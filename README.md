@@ -55,8 +55,6 @@ I enjoy understanding how real-world systems work internally and turning complex
 
 * 🟢 Solved **1000+ coding problems** across multiple platforms
 * 🟢 Solved **800+ problems on LeetCode**
-* 🟠 Solved **150+ problems on GeeksforGeeks**
-* 🔵 Active on Codeforces and CodeChef
 * ⭐ Maximum **LeetCode Rating: 1780**
 * 🚀 Strong foundation in algorithms, data structures, and problem-solving
 
@@ -160,11 +158,10 @@ https://github.com/rajanSoni0/Bank-Management-Project-cpp
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats  
+![Rajan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajanSoni0&show_icons=true&theme=radical)  
 
-![Rajan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajanSoni0\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajanSoni0\&layout=compact\&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajanSoni0&layout=compact&theme=radical)  
 
 ---
 

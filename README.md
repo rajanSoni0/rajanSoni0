@@ -64,12 +64,12 @@ A codebase-aware assistant that helps developers understand repositories and tec
 
 ## Experience
 
-**AI Workflow Intern · Insignia Consultancy Solutions**  
-August 2026 – Present · Remote
+**GenAI Engineering Intern · Insignia Consultancy Solutions**  
+June 2026 – September 2026 · Remote
 
-- Build and configure ComfyUI-based workflows for AI media generation and processing.
-- Debug workflow execution failures and model integration issues.
-- Iterate on workflow configurations and outputs based on project requirements.
+- Built and validated 4 ComfyUI workflows.
+- Resolved 10–15 workflow failures involving CUDA/GPU errors, tensor shapes, model compatibility, dependencies, and backend integration.
+- Deployed ComfyUI on RunPod GPU infrastructure and helped build reusable Dockerized environments.
 
 ## Problem solving & learning
 

@@ -1,0 +1,134 @@
+name: Refresh profile activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+
+permissions: {}
+
+concurrency:
+  group: profile-activity-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate activity graphic from GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPOSITORY: ${{ github.repository }}
+          GH_OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import base64
+          import datetime as dt
+          import json
+          import os
+          import urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          repo = os.environ["GH_REPOSITORY"]
+          owner = os.environ["GH_OWNER"]
+          def api(path, payload=None, method=None):
+              req = urllib.request.Request(
+                  "https://api.github.com" + path,
+                  data=None if payload is None else json.dumps(payload).encode(),
+                  method=method,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Accept": "application/vnd.github+json",
+                      "Content-Type": "application/json",
+                      "User-Agent": "GitHub-profile-activity"
+                  }
+              )
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  return json.load(response)
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              repositories(privacy: PUBLIC, first: 1) { totalCount }
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays { date weekday contributionCount contributionLevel }
+                  }
+                }
+              }
+            }
+          }
+          """
+          response = api("/graphql", {"query": query, "variables": {"login": owner}})
+          if response.get("errors"):
+              raise RuntimeError("GitHub contribution API returned an error: " + str(response["errors"]))
+          user = response["data"]["user"]
+          count = user["repositories"]["totalCount"]
+          calendar = user["contributionsCollection"]["contributionCalendar"]
+          total = calendar["totalContributions"]
+          stamp = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y")
+          colors = {
+              "NONE": "#1D2C40",
+              "FIRST_QUARTILE": "#155E63",
+              "SECOND_QUARTILE": "#0D9488",
+              "THIRD_QUARTILE": "#2DD4BF",
+              "FOURTH_QUARTILE": "#99F6E4",
+          }
+
+          svg = [
+              '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">',
+              '<title id="title">GitHub activity over the past year</title>',
+              f'<desc id="desc">{total} GitHub-visible contributions and {count} public repositories. Updated {stamp}.</desc>',
+              '<rect x=".5" y=".5" width="999" height="219" rx="14" fill="#0C1829" stroke="#314765"/>',
+              '<g font-family="system-ui, sans-serif">',
+              '<text x="28" y="37" font-size="20" font-weight="650" fill="#E6EFFB">GitHub activity · past year</text>',
+              f'<text x="28" y="94" font-size="46" font-weight="750" fill="#5EEAD4">{total:,}</text>',
+              '<text x="28" y="115" font-size="13" fill="#A4BEDA">visible contributions</text>',
+              f'<text x="28" y="154" font-size="29" font-weight="650" fill="#E6EFFB">{count}</text>',
+              '<text x="28" y="174" font-size="13" fill="#A4BEDA">public repositories</text>',
+          ]
+          weeks = calendar["weeks"]
+          step = min(14.0, 740.0 / max(1, len(weeks)))
+          marked_month = None
+          last_label = -100
+          for i, week in enumerate(weeks):
+              x = 230 + i * step
+              for day in week["contributionDays"]:
+                  day_date = dt.date.fromisoformat(day["date"])
+                  month = (day_date.year, day_date.month)
+                  if day_date.day <= 7 and month != marked_month and x - last_label >= 45:
+                      svg.append(f'<text x="{x:.1f}" y="61" font-size="11" fill="#A4BEDA">{day_date:%b}</text>')
+                      marked_month = month
+                      last_label = x
+                  y = 71 + day["weekday"] * 15
+                  fill = colors[day["contributionLevel"]]
+                  svg.append(f'<rect x="{x:.1f}" y="{y}" width="{step - 3:.1f}" height="12" rx="2" fill="{fill}"><title>{day_date.isoformat()}: {day["contributionCount"]} contributions</title></rect>')
+          svg.append(f'<text x="28" y="204" font-size="11" fill="#97AEC8">Updated {stamp} · GitHub API</text>')
+          svg.append('<text x="823" y="202" font-size="10" fill="#97AEC8">Less</text>')
+          for i, fill in enumerate(colors.values()):
+              svg.append(f'<rect x="{851 + i * 15}" y="192" width="12" height="12" rx="2" fill="{fill}"/>')
+          svg.append('<text x="930" y="202" font-size="10" fill="#97AEC8">More</text>')
+          svg.append('</g></svg>')
+          image = ("\n".join(svg) + "\n").encode()
+          path = f"/repos/{repo}/contents/assets/github-activity.svg"
+          current = api(path)
+          if base64.b64decode(current["content"]) == image:
+              print("Activity is already up to date.")
+          else:
+              api(path, {
+                  "message": "Refresh GitHub activity graphic",
+                  "content": base64.b64encode(image).decode(),
+                  "sha": current["sha"]
+              }, "PUT")
+              print("Activity graphic updated.")
+          PY

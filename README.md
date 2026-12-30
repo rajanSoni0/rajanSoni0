@@ -79,15 +79,11 @@ August 2026 – Present · Remote
 
 [LeetCode profile →](https://leetcode.com/u/rajan_soni__/) &nbsp;·&nbsp; [Codeforces practice →](https://github.com/rajanSoni0/codeforces-cp31)
 
-<details>
-<summary><b>GitHub activity</b></summary>
-<br/>
+## GitHub activity
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=rajanSoni0&show_icons=true&theme=github_dark&hide_border=true)
+[![GitHub activity — view the live contribution calendar](./assets/github-activity.svg)](https://github.com/rajanSoni0#contribution-graph)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajanSoni0&layout=compact&theme=github_dark&hide_border=true)
-
-</details>
+[Live contribution calendar →](https://github.com/rajanSoni0#contribution-graph) &nbsp;·&nbsp; [Public repositories →](https://github.com/rajanSoni0?tab=repositories)
 
 ---
 

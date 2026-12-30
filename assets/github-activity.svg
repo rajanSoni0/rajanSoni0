@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity</title><desc id="desc">18 public repositories. Select this card to view the live GitHub contribution calendar.</desc>
+<rect x=".5" y=".5" width="999" height="189" rx="14" fill="#0C1829" stroke="#314765"/>
+<text x="30" y="42" font-family="system-ui, sans-serif" font-size="20" font-weight="650" fill="#E6EFFB">GitHub activity</text>
+<text x="30" y="112" font-family="system-ui, sans-serif" font-size="54" font-weight="750" fill="#5EEAD4">18</text>
+<text x="108" y="105" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#C4D5E9">public repositories</text>
+<text x="30" y="155" font-family="system-ui, sans-serif" font-size="15" fill="#97AEC8">Repository snapshot · 30 Dec 2026</text>
+<rect x="520" y="47" width="444" height="96" rx="12" fill="#132740" stroke="#4B759E"/>
+<text x="545" y="83" font-family="system-ui, sans-serif" font-size="19" font-weight="600" fill="#CFEBE7">View live contributions →</text>
+<text x="545" y="113" font-family="system-ui, sans-serif" font-size="15" fill="#A4BEDA">GitHub's native calendar and recent activity</text>
+</svg>

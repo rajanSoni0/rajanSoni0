@@ -1,230 +1,100 @@
-# 👋 Hi, I'm Rajan Soni
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Rajan Soni — Backend Engineering, Distributed Systems and Applied AI" width="100%"/>
+  <br/><br/>
+  <a href="https://rajansoni.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/rajansoni0"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/rajan_soni__/"><img alt="LeetCode" src="https://img.shields.io/badge/LEETCODE-B45309?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+  <a href="mailto:princesoni20220@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-334155?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</div>
 
-💻 **Software Engineer | Java & Spring Boot | DSA Problem Solver**
+<br/>
 
-I am a Computer Science undergraduate focused on software engineering, backend development, and problem solving.
+I'm **Rajan Soni**, a Computer Science undergraduate who enjoys building software from the inside out — from secure APIs and distributed services to AI-powered developer tools.
 
-I enjoy building backend systems using **Java and Spring Boot**, designing secure REST APIs, working with databases, and understanding how systems work internally. Alongside backend development, I have a strong foundation in **Data Structures & Algorithms and core computer science concepts**.
+**B.Tech CSE · May 2027 graduate** &nbsp;|&nbsp; **900+ LeetCode problems solved**
 
-I also have hands-on experience working with **AI workflows and ComfyUI**, including workflow configuration, model integration, and debugging AI pipelines.
+Open to **Software Engineering and Backend Engineering internships and graduate roles**.
 
----
+## Featured projects
 
-## 🚀 Tech Stack
+### [NexGate](https://github.com/rajanSoni0/nexgate) — API Gateway & Management Platform
 
-### 💻 Languages
+A custom API gateway built from scratch with **five Spring Boot microservices**, separating the control plane from the data plane.
 
-* Java
-* C++
-* SQL
+- Dynamic routing, JWT authentication, Redis-backed rate limiting and idempotency.
+- Kafka-driven configuration updates and asynchronous API analytics.
+- Containerized deployment on AWS EC2 with Nginx, MySQL and MongoDB.
 
-### ⚙️ Backend Development
+`Java 21` `Spring Boot` `Redis` `Kafka` `MySQL` `MongoDB` `Docker`
 
-* Spring Boot
-* Spring Security
-* Spring Data JPA
-* Hibernate
-* REST APIs
-* JWT Authentication
+[Repository & architecture →](https://github.com/rajanSoni0/nexgate) &nbsp;·&nbsp; [Demo →](https://nex-gate.dev)
 
-### 🗄️ Databases & Messaging
+### [Coderithm](https://github.com/rajanSoni0/coderithm) — AI Engineering Assistant
 
-* MySQL
-* Redis
-* Apache Kafka
+A codebase-aware assistant that helps developers understand repositories and technical documentation with verifiable, line-level citations.
 
-### 🛠️ Build & DevOps
+- Hybrid retrieval using pgvector similarity search, PostgreSQL full-text search and reciprocal rank fusion.
+- Real-time streaming responses via Server-Sent Events.
+- MCP-based developer tools with human approval for write actions, Redis caching and rate limiting.
 
-* Gradle
-* Docker
-* Git
-* GitHub
+`Java 21` `Spring AI` `RAG` `MCP` `PostgreSQL` `pgvector` `Redis`
 
-### 🔧 Tools
+[Repository & architecture →](https://github.com/rajanSoni0/coderithm) &nbsp;·&nbsp; [Demo →](https://coderithm.nex-gate.dev)
 
-* IntelliJ IDEA
-* Postman
-* FFmpeg
+### More projects
 
-### 🤖 AI Tools & Workflows
+| Project | Engineering focus |
+| :--- | :--- |
+| [Quora Backend API](https://github.com/rajanSoni0/Quora-App-Spring) | Q&A backend with 31 REST endpoints, rotating refresh tokens, role-based authorization, DTO validation and automated tests. [Swagger →](https://quora-app-spring-1.onrender.com/swagger-ui.html) |
+| [FinTrack — Banking System](https://github.com/rajanSoni0/Bank-Management-Project-cpp) | Modular C++ application with custom binary search trees, hash tables, role-based operations and persistent file storage. |
+| [Low-Level Design](https://github.com/rajanSoni0/LowLevelDesign) | Practice and exploration of object-oriented software design. |
 
-* ComfyUI
-* AI Workflow Development
-* Prompt Engineering
-* Model Integration
+<sub>Hosted demos may be unavailable during downtime or cold starts.</sub>
 
-### 📚 Core Concepts
+## Technical toolkit
 
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* DBMS
-* SOLID Principles
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Java 21, C++, SQL |
+| **Backend** | Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, JWT |
+| **Data & messaging** | MySQL, PostgreSQL, pgvector, MongoDB, Redis, Apache Kafka |
+| **AI engineering** | Spring AI, RAG, MCP, ComfyUI, model integration |
+| **Infrastructure** | Docker, Docker Compose, Nginx, AWS EC2, Git, Maven, Gradle |
+| **Testing & tools** | JUnit, Mockito, MockMvc, Postman, IntelliJ IDEA, FFmpeg |
 
----
+## Experience
 
-## 💼 Experience
+**AI Workflow Intern · Insignia Consultancy Solutions**  
+August 2026 – Present · Remote
 
-### AI Workflow Intern — Insignia Consultancy Solutions
-**August 2026 – Present | Remote**
+- Build and configure ComfyUI-based workflows for AI media generation and processing.
+- Debug workflow execution failures and model integration issues.
+- Iterate on workflow configurations and outputs based on project requirements.
 
-Working on ComfyUI-based AI workflows for media generation and processing.
+## Problem solving & learning
 
-* Build and configure AI workflows using nodes, models, and workflow components according to project requirements.
-* Debug workflow execution failures and model integration issues using AI-assisted troubleshooting.
-* Iterate on workflow configurations to achieve the required outputs.
-* Collaborate with team members to understand workflow requirements and resolve implementation issues.
-* Refine AI-generated outputs to meet project goals.
+- **900+** LeetCode problems solved · **1780** peak rating
+- Core interests: data structures, algorithms, concurrency, authentication, distributed systems and backend architecture.
+- Currently exploring system design, GenAI engineering and open-source development, including Apache Fineract.
 
----
+[LeetCode profile →](https://leetcode.com/u/rajan_soni__/) &nbsp;·&nbsp; [Codeforces practice →](https://github.com/rajanSoni0/codeforces-cp31)
 
-## 🧠 DSA & Problem Solving
+<details>
+<summary><b>GitHub activity</b></summary>
+<br/>
 
-* 🟢 Solved **850+ Data Structures & Algorithms problems on LeetCode**
-* ⭐ **LeetCode Rating: 1780**
-* 🚀 Strong foundation in algorithms, data structures, and problem solving
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=rajanSoni0&show_icons=true&theme=github_dark&hide_border=true)
 
-I enjoy solving algorithmic problems and continuously improving my ability to design efficient solutions.
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajanSoni0&layout=compact&theme=github_dark&hide_border=true)
 
----
-
-## 📌 Featured Projects
-
-### 💬 Quora Backend API
-
-A Quora-style backend application built with Java and Spring Boot, providing REST APIs for questions, answers, comments, tags, and user profiles.
-
-#### ✨ Features
-
-* JWT-based authentication
-* Role-based authorization with USER and ADMIN roles
-* Question, answer, comment, tag, and profile management
-* Validated REST APIs
-* Pagination
-* Centralized exception handling
-* DTO-based API design
-* Layered Controller → Service → Repository architecture
-* MySQL persistence using Spring Data JPA and Hibernate
-
-#### 🛠️ Tech Stack
-
-Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, JWT
-
-🔗 **Repository:**  
-https://github.com/rajanSoni0/Quora-App-Spring
+</details>
 
 ---
 
-### 🏦 FinTrack — Console-Based Banking Management System
+<div align="center">
 
-A modular, role-based banking management system developed in C++ using Object-Oriented Programming and data structures.
+**Build. Break. Learn. Improve. Repeat.**
 
-#### ✨ Features
+[Portfolio](https://rajansoni.pages.dev/) · [LinkedIn](https://linkedin.com/in/rajansoni0) · [Email](mailto:princesoni20220@gmail.com)
 
-* Admin, Staff, and Customer roles
-* Account management
-* Deposits and withdrawals
-* Fund transfers
-* Transaction history
-* Persistent file-based storage
-* Binary Search Tree based account storage
-* Hash Table with chaining for authentication
-
-#### 🛠️ Tech Stack
-
-C++, OOP, Binary Search Tree, Hash Tables, File Handling
-
-🔗 **Repository:**  
-https://github.com/rajanSoni0/Bank-Management-Project-cpp
-
----
-
-## 💡 What I Work With
-
-✔ Java & Spring Boot backend development
-
-✔ Secure REST API development
-
-✔ Spring Security & JWT authentication
-
-✔ JPA/Hibernate & MySQL
-
-✔ Data Structures & Algorithms
-
-✔ Object-Oriented Programming
-
-✔ AI workflow development with ComfyUI
-
-✔ Debugging and problem solving
-
-✔ Git, Docker and Gradle
-
----
-
-## 📚 Currently Learning
-
-* Advanced Spring Boot
-* Backend Architecture
-* System Design
-* Distributed Systems
-* Redis & Apache Kafka
-* Design Patterns
-* Advanced Data Structures & Algorithms
-
----
-
-## 🎯 2026 Goals
-
-* 🚀 Secure a Software Engineering / Backend Engineering role
-* 🧠 Continue improving DSA and problem-solving skills
-* ⚙️ Build production-oriented backend systems
-* 🏗️ Strengthen System Design and backend architecture
-* 🤖 Explore practical AI workflow development
-* 🌱 Contribute to Open Source
-
----
-
-## 📊 GitHub Stats
-
-![Rajan's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajanSoni0&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajanSoni0&layout=compact&theme=radical)
-
----
-
-## 🔗 Coding & Professional Profiles
-
-💻 **GitHub**  
-https://github.com/rajanSoni0
-
-🧠 **LeetCode**  
-https://leetcode.com/u/rajan_soni__
-
-💼 **LinkedIn**  
-https://linkedin.com/in/rajansoni0
-
----
-
-## 📫 Contact
-
-📧 **Email:** princesoni20220@gmail.com
-
-💼 **LinkedIn:**  
-https://linkedin.com/in/rajansoni0
-
-💻 **GitHub:**  
-https://github.com/rajanSoni0
-
----
-
-## ⚡ Fun Facts
-
-* I enjoy solving problems and debugging code.
-* I like understanding how systems work behind the scenes.
-* I enjoy building backend systems more than working on frontend development.
-* I believe consistent practice beats short bursts of motivation.
-
----
-
-### ✨ Motto
-
-> **Build. Break. Learn. Improve. Repeat.**
+</div>
